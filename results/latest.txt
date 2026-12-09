@@ -35,84 +35,79 @@ Fetching TAOUSDT ...
 ==============================================================
 
   FETUSDT
-    Price       : 0.080000   RSI: 22.1   Vol: 0.31x avg -- low
+    Price       : 0.082800   RSI: 30.3   Vol: 1.36x avg -- elevated
     EMAs        : below EMA20 | below EMA50 | below EMA200
-    RSI 5-bar   : 32.3 -> 33.5 -> 32.0 -> 22.3 -> 22.1
-    SL (current): 0.078267  (-2.17%)
-    TP (current): 0.083466  (+4.33%)
+    RSI 5-bar   : 33.5 -> 32.0 -> 22.3 -> 21.8 -> 30.3
+    SL (current): 0.076020  (-8.19%)
+    TP (current): 0.096359  (+16.38%)
     Signal now  : none
-    Last candle : 2026-12-09 04:00 UTC
+    Last candle : 2026-12-09 08:00 UTC
 
   ONDOUSDT
-    Price       : 0.224260   RSI: 41.2   Vol: 0.06x avg -- low
-    EMAs        : below EMA20 | below EMA50 | below EMA200
-    RSI 5-bar   : 36.4 -> 42.0 -> 41.5 -> 40.1 -> 41.2
-    SL (current): 0.218177  (-2.71%)
-    TP (current): 0.236425  (+5.42%)
+    Price       : 0.230240   RSI: 48.1   Vol: 4.86x avg -- elevated
+    EMAs        : above EMA20 | below EMA50 | below EMA200
+    RSI 5-bar   : 42.0 -> 41.5 -> 40.1 -> 45.1 -> 48.1
+    SL (current): 0.217985  (-5.32%)
+    TP (current): 0.254750  (+10.65%)
     Signal now  : none
-    Last candle : 2026-12-09 04:00 UTC
+    Last candle : 2026-12-09 08:00 UTC
 
   RENDERUSDT
-    Price       : 1.0580   RSI: 40.5   Vol: 0.07x avg -- low
+    Price       : 1.0720   RSI: 44.5   Vol: 0.37x avg -- low
     EMAs        : below EMA20 | below EMA50 | below EMA200
-    RSI 5-bar   : 45.7 -> 45.7 -> 44.1 -> 40.9 -> 40.5
-    SL (current): 1.0427  (-1.44%)
-    TP (current): 1.0885  (+2.88%)
+    RSI 5-bar   : 45.7 -> 44.1 -> 40.9 -> 43.6 -> 44.5
+    SL (current): 1.0427  (-2.74%)
+    TP (current): 1.1307  (+5.47%)
     Signal now  : none
-    Last candle : 2026-12-09 04:00 UTC
+    Last candle : 2026-12-09 08:00 UTC
 
   LINKUSDT
-    Price       : 7.1701   RSI: 33.5   Vol: 0.14x avg -- low
+    Price       : 7.3099   RSI: 39.9   Vol: 0.78x avg -- average
     EMAs        : below EMA20 | below EMA50 | below EMA200
-    RSI 5-bar   : 36.4 -> 38.7 -> 36.2 -> 33.7 -> 33.5
-    SL (current): 7.0502  (-1.67%)
-    TP (current): 7.4099  (+3.34%)
+    RSI 5-bar   : 38.7 -> 36.2 -> 33.7 -> 37.3 -> 39.9
+    SL (current): 7.0484  (-3.58%)
+    TP (current): 7.8328  (+7.15%)
     Signal now  : none
-    Last candle : 2026-12-09 04:00 UTC
+    Last candle : 2026-12-09 08:00 UTC
 
   DOGEUSDT
-    Price       : 0.048340   RSI: 44.5   Vol: 0.12x avg -- low
+    Price       : 0.048870   RSI: 47.3   Vol: 0.70x avg -- average
     EMAs        : below EMA20 | below EMA50 | below EMA200
-    RSI 5-bar   : 42.1 -> 47.2 -> 45.4 -> 43.8 -> 44.5
-    SL (current): 0.047339  (-2.07%)
-    TP (current): 0.050342  (+4.14%)
+    RSI 5-bar   : 47.2 -> 45.4 -> 43.8 -> 46.5 -> 47.3
+    SL (current): 0.047329  (-3.15%)
+    TP (current): 0.051952  (+6.31%)
     Signal now  : none
-    Last candle : 2026-12-09 04:00 UTC
+    Last candle : 2026-12-09 08:00 UTC
 
   HBARUSDT
-    Price       : 0.047520   RSI: 43.4   Vol: 0.05x avg -- low
+    Price       : 0.047550   RSI: 43.5   Vol: 0.33x avg -- low
     EMAs        : below EMA20 | below EMA50 | below EMA200
-    RSI 5-bar   : 48.6 -> 47.2 -> 43.9 -> 43.6 -> 43.4
-    SL (current): 0.046846  (-1.42%)
-    TP (current): 0.048868  (+2.84%)
+    RSI 5-bar   : 47.2 -> 43.9 -> 43.6 -> 43.7 -> 43.5
+    SL (current): 0.046500  (-2.21%)
+    TP (current): 0.049650  (+4.42%)
     Signal now  : none
-    Last candle : 2026-12-09 04:00 UTC
+    Last candle : 2026-12-09 08:00 UTC
 
   TAOUSDT
-    Price       : 148.330   RSI: 38.6   Vol: 0.12x avg -- low
+    Price       : 149.990   RSI: 42.0   Vol: 0.75x avg -- average
     EMAs        : below EMA20 | below EMA50 | below EMA200
-    RSI 5-bar   : 42.2 -> 43.0 -> 40.0 -> 38.1 -> 38.6
-    SL (current): 145.542  (-1.88%)
-    TP (current): 153.907  (+3.76%)
+    RSI 5-bar   : 43.0 -> 40.0 -> 38.1 -> 39.0 -> 42.0
+    SL (current): 145.476  (-3.01%)
+    TP (current): 159.017  (+6.02%)
     Signal now  : none
-    Last candle : 2026-12-09 04:00 UTC
+    Last candle : 2026-12-09 08:00 UTC
 
 ==============================================================
   SECTION 4 -- VOLUME / CANDLE VALIDITY CHECK
 ==============================================================
-  WARNING  ONDOUSDT last candle volume is very low (0.06x avg) -- candle may still be forming. Wait for close before entering.
-  WARNING  RENDERUSDT last candle volume is very low (0.07x avg) -- candle may still be forming. Wait for close before entering.
-  WARNING  LINKUSDT last candle volume is very low (0.14x avg) -- candle may still be forming. Wait for close before entering.
-  WARNING  DOGEUSDT last candle volume is very low (0.12x avg) -- candle may still be forming. Wait for close before entering.
-  WARNING  HBARUSDT last candle volume is very low (0.05x avg) -- candle may still be forming. Wait for close before entering.
-  WARNING  TAOUSDT last candle volume is very low (0.12x avg) -- candle may still be forming. Wait for close before entering.
+  All candles have adequate volume (>= 0.3x avg).
 
 ==============================================================
   SECTION 5 -- WINNER SELECTION
 ==============================================================
   FETUSDT leads with score -0.0000 (0.0% win rate over 7 trades, EV -1.000R).
   No signal is active at the last close -- consider waiting for a fresh trigger rather than entering at market.
-  RSI at 22.1 is oversold, increasing the probability of a bounce setup.
+  RSI at 30.3 is oversold, increasing the probability of a bounce setup.
   ONDOUSDT is the backup; it scores -0.0000 (+0.0000 vs FETUSDT) with a weaker current setup quality.
 
 ==============================================================
@@ -122,9 +117,9 @@ Fetching TAOUSDT ...
 ════════════════════════════════════════════
   TOP PICK: FETUSDT
 ════════════════════════════════════════════
-  ENTRY       : $0.080000
-  STOP LOSS   : $0.078267  (-2.17%)
-  TAKE PROFIT : $0.083466  (+4.33%)
+  ENTRY       : $0.082800
+  STOP LOSS   : $0.076020  (-8.19%)
+  TAKE PROFIT : $0.096359  (+16.38%)
   R:R         : 1:2.0
   Signal      : EMA50 Bounce (last historical)
   Backtest    : 0.0% win rate | 7 trades | EV -1.000R
@@ -137,9 +132,9 @@ Fetching TAOUSDT ...
 ════════════════════════════════════════════
   BACKUP: ONDOUSDT
 ════════════════════════════════════════════
-  ENTRY       : $0.224260
-  STOP LOSS   : $0.218177  (-2.71%)
-  TAKE PROFIT : $0.236425  (+5.42%)
+  ENTRY       : $0.230240
+  STOP LOSS   : $0.217985  (-5.32%)
+  TAKE PROFIT : $0.254750  (+10.65%)
   R:R         : 1:2.0
   Signal      : EMA50 Bounce (last historical)
   Backtest    : 0.0% win rate | 6 trades | EV -1.000R
