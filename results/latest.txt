@@ -35,72 +35,74 @@ Fetching TAOUSDT ...
 ==============================================================
 
   FETUSDT
-    Price       : 0.083500   RSI: 46.1   Vol: 0.59x avg -- average
+    Price       : 0.082200   RSI: 42.3   Vol: 0.17x avg -- low
     EMAs        : below EMA20 | below EMA50 | below EMA200
-    RSI 5-bar   : 41.8 -> 35.6 -> 37.8 -> 34.3 -> 46.1
-    SL (current): 0.078864  (-5.55%)
-    TP (current): 0.092771  (+11.10%)
+    RSI 5-bar   : 35.6 -> 37.8 -> 34.3 -> 44.5 -> 42.3
+    SL (current): 0.078896  (-4.02%)
+    TP (current): 0.088808  (+8.04%)
     Signal now  : none
-    Last candle : 2026-12-16 00:00 UTC
+    Last candle : 2026-12-16 04:00 UTC
 
   ONDOUSDT
-    Price       : 0.203590   RSI: 38.9   Vol: 0.32x avg -- low
+    Price       : 0.200440   RSI: 34.7   Vol: 0.18x avg -- low
     EMAs        : below EMA20 | below EMA50 | below EMA200
-    RSI 5-bar   : 32.4 -> 31.0 -> 36.3 -> 32.6 -> 38.9
-    SL (current): 0.196236  (-3.61%)
-    TP (current): 0.218298  (+7.22%)
+    RSI 5-bar   : 31.0 -> 36.3 -> 32.6 -> 37.1 -> 34.7
+    SL (current): 0.197105  (-1.66%)
+    TP (current): 0.207110  (+3.33%)
     Signal now  : none
-    Last candle : 2026-12-16 00:00 UTC
+    Last candle : 2026-12-16 04:00 UTC
 
   RENDERUSDT
-    Price       : 0.989000   RSI: 38.6   Vol: 0.42x avg -- low
+    Price       : 0.975000   RSI: 34.7   Vol: 0.14x avg -- low
     EMAs        : below EMA20 | below EMA50 | below EMA200
-    RSI 5-bar   : 31.5 -> 29.7 -> 30.2 -> 26.4 -> 38.6
-    SL (current): 0.948199  (-4.13%)
-    TP (current): 1.0706  (+8.25%)
+    RSI 5-bar   : 29.7 -> 30.2 -> 26.4 -> 36.7 -> 34.7
+    SL (current): 0.948413  (-2.73%)
+    TP (current): 1.0282  (+5.45%)
     Signal now  : none
-    Last candle : 2026-12-16 00:00 UTC
+    Last candle : 2026-12-16 04:00 UTC
 
   LINKUSDT
-    Price       : 7.0667   RSI: 47.8   Vol: 1.04x avg -- average
+    Price       : 7.0313   RSI: 46.4   Vol: 0.41x avg -- low
     EMAs        : below EMA20 | below EMA50 | below EMA200
-    RSI 5-bar   : 37.5 -> 40.7 -> 49.9 -> 41.7 -> 47.8
-    SL (current): 6.7083  (-5.07%)
-    TP (current): 7.7834  (+10.14%)
+    RSI 5-bar   : 40.7 -> 49.9 -> 41.7 -> 46.8 -> 46.4
+    SL (current): 6.8225  (-2.97%)
+    TP (current): 7.4489  (+5.94%)
     Signal now  : none
-    Last candle : 2026-12-16 00:00 UTC
+    Last candle : 2026-12-16 04:00 UTC
 
   DOGEUSDT
-    Price       : 0.044900   RSI: 37.9   Vol: 1.01x avg -- average
+    Price       : 0.044650   RSI: 36.5   Vol: 0.44x avg -- low
     EMAs        : below EMA20 | below EMA50 | below EMA200
-    RSI 5-bar   : 33.1 -> 31.3 -> 35.5 -> 31.3 -> 37.9
-    SL (current): 0.043670  (-2.74%)
-    TP (current): 0.047361  (+5.48%)
+    RSI 5-bar   : 31.3 -> 35.5 -> 31.3 -> 37.7 -> 36.5
+    SL (current): 0.043681  (-2.17%)
+    TP (current): 0.046589  (+4.34%)
     Signal now  : none
-    Last candle : 2026-12-16 00:00 UTC
+    Last candle : 2026-12-16 04:00 UTC
 
   HBARUSDT
-    Price       : 0.045930   RSI: 43.6   Vol: 0.83x avg -- average
+    Price       : 0.045680   RSI: 41.2   Vol: 0.56x avg -- average
     EMAs        : below EMA20 | below EMA50 | below EMA200
-    RSI 5-bar   : 39.7 -> 38.9 -> 35.2 -> 32.5 -> 43.6
-    SL (current): 0.044445  (-3.23%)
-    TP (current): 0.048900  (+6.47%)
+    RSI 5-bar   : 38.9 -> 35.2 -> 32.5 -> 41.8 -> 41.2
+    SL (current): 0.044450  (-2.69%)
+    TP (current): 0.048141  (+5.39%)
     Signal now  : none
-    Last candle : 2026-12-16 00:00 UTC
+    Last candle : 2026-12-16 04:00 UTC
 
   TAOUSDT
-    Price       : 151.520   RSI: 56.1   Vol: 0.97x avg -- average
+    Price       : 152.020   RSI: 56.9   Vol: 0.60x avg -- average
     EMAs        : above EMA20 | above EMA50 | below EMA200
-    RSI 5-bar   : 45.5 -> 44.2 -> 48.2 -> 44.3 -> 56.1
-    SL (current): 139.931  (-7.65%)
-    TP (current): 174.698  (+15.30%)
-    Signal now  : EMA50 Bounce
-    Last candle : 2026-12-16 00:00 UTC
+    RSI 5-bar   : 44.2 -> 48.2 -> 44.3 -> 55.5 -> 56.9
+    SL (current): 141.648  (-6.82%)
+    TP (current): 172.765  (+13.65%)
+    Signal now  : none
+    Last candle : 2026-12-16 04:00 UTC
 
 ==============================================================
   SECTION 4 -- VOLUME / CANDLE VALIDITY CHECK
 ==============================================================
-  All candles have adequate volume (>= 0.3x avg).
+  WARNING  FETUSDT last candle volume is very low (0.17x avg) -- candle may still be forming. Wait for close before entering.
+  WARNING  ONDOUSDT last candle volume is very low (0.18x avg) -- candle may still be forming. Wait for close before entering.
+  WARNING  RENDERUSDT last candle volume is very low (0.14x avg) -- candle may still be forming. Wait for close before entering.
 
 ==============================================================
   SECTION 5 -- WINNER SELECTION
@@ -116,9 +118,9 @@ Fetching TAOUSDT ...
 ════════════════════════════════════════════
   TOP PICK: FETUSDT
 ════════════════════════════════════════════
-  ENTRY       : $0.083500
-  STOP LOSS   : $0.078864  (-5.55%)
-  TAKE PROFIT : $0.092771  (+11.10%)
+  ENTRY       : $0.082200
+  STOP LOSS   : $0.078896  (-4.02%)
+  TAKE PROFIT : $0.088808  (+8.04%)
   R:R         : 1:2.0
   Signal      : EMA50 Bounce (last historical)
   Backtest    : 0.0% win rate | 6 trades | EV -1.000R
@@ -131,9 +133,9 @@ Fetching TAOUSDT ...
 ════════════════════════════════════════════
   BACKUP: ONDOUSDT
 ════════════════════════════════════════════
-  ENTRY       : $0.203590
-  STOP LOSS   : $0.196236  (-3.61%)
-  TAKE PROFIT : $0.218298  (+7.22%)
+  ENTRY       : $0.200440
+  STOP LOSS   : $0.197105  (-1.66%)
+  TAKE PROFIT : $0.207110  (+3.33%)
   R:R         : 1:2.0
   Signal      : EMA50 Bounce (last historical)
   Backtest    : 0.0% win rate | 6 trades | EV -1.000R
@@ -144,7 +146,6 @@ Fetching TAOUSDT ...
 ==============================================================
   SECTION 8 -- WARNINGS
 ==============================================================
-  Wait for candle close at 04:00 UTC
   Counter-trend trade -- consider 50% position size
 
 Full results saved to /tmp/binance_analysis.json
