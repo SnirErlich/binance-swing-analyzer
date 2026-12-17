@@ -13,32 +13,32 @@
     },
     "current_state": {
       "symbol": "FETUSDT",
-      "price": 0.0899,
-      "rsi": 65.0,
-      "atr": 0.00273573,
-      "vol_ratio": 0.44,
-      "vol_label": "low",
-      "ema20": 0.08388277,
-      "ema50": 0.08665838,
-      "ema200": 0.10952734,
+      "price": 0.0918,
+      "rsi": 68.3,
+      "atr": 0.00281175,
+      "vol_ratio": 0.63,
+      "vol_label": "average",
+      "ema20": 0.08455924,
+      "ema50": 0.0868261,
+      "ema200": 0.10934164,
       "ema_pos": [
         "above EMA20",
         "above EMA50",
         "below EMA200"
       ],
       "rsi_trend": [
-        41.3,
         47.5,
         54.9,
         59.2,
-        65.0
+        63.4,
+        68.3
       ],
-      "sl": 0.07787928,
-      "tp": 0.11394144,
-      "sl_pct": 13.37,
-      "tp_pct": 26.74,
-      "last_dt": "2026-12-17 12:00 UTC",
-      "last_ts_ms": 1797508800000,
+      "sl": 0.07945647,
+      "tp": 0.11648705,
+      "sl_pct": 13.45,
+      "tp_pct": 26.89,
+      "last_dt": "2026-12-17 16:00 UTC",
+      "last_ts_ms": 1797523200000,
       "curr_signals": []
     }
   },
@@ -56,33 +56,35 @@
     },
     "current_state": {
       "symbol": "ONDOUSDT",
-      "price": 0.21225,
-      "rsi": 57.5,
-      "atr": 0.00498069,
-      "vol_ratio": 0.46,
-      "vol_label": "low",
-      "ema20": 0.20597767,
-      "ema50": 0.2138348,
-      "ema200": 0.2643347,
+      "price": 0.2155,
+      "rsi": 61.5,
+      "atr": 0.00508871,
+      "vol_ratio": 1.48,
+      "vol_label": "elevated",
+      "ema20": 0.20678805,
+      "ema50": 0.21385791,
+      "ema200": 0.26383257,
       "ema_pos": [
         "above EMA20",
-        "below EMA50",
+        "above EMA50",
         "below EMA200"
       ],
       "rsi_trend": [
-        37.0,
         46.0,
         51.5,
         53.6,
-        57.5
+        56.1,
+        61.5
       ],
-      "sl": 0.19596579,
-      "tp": 0.24481842,
-      "sl_pct": 7.67,
-      "tp_pct": 15.34,
-      "last_dt": "2026-12-17 12:00 UTC",
-      "last_ts_ms": 1797508800000,
-      "curr_signals": []
+      "sl": 0.19697339,
+      "tp": 0.25255322,
+      "sl_pct": 8.6,
+      "tp_pct": 17.19,
+      "last_dt": "2026-12-17 16:00 UTC",
+      "last_ts_ms": 1797523200000,
+      "curr_signals": [
+        "EMA50 Bounce"
+      ]
     }
   },
   {
@@ -99,35 +101,33 @@
     },
     "current_state": {
       "symbol": "RENDERUSDT",
-      "price": 1.053,
-      "rsi": 61.4,
-      "atr": 0.02457409,
-      "vol_ratio": 0.41,
+      "price": 1.062,
+      "rsi": 63.4,
+      "atr": 0.02473206,
+      "vol_ratio": 0.34,
       "vol_label": "low",
-      "ema20": 1.00512587,
-      "ema50": 1.03639495,
-      "ema200": 1.217366,
+      "ema20": 1.00968077,
+      "ema50": 1.03702229,
+      "ema200": 1.21575079,
       "ema_pos": [
         "above EMA20",
         "above EMA50",
         "below EMA200"
       ],
       "rsi_trend": [
-        42.3,
         47.7,
         49.0,
         56.6,
-        61.4
+        59.4,
+        63.4
       ],
-      "sl": 0.95662777,
-      "tp": 1.24574445,
-      "sl_pct": 9.15,
-      "tp_pct": 18.3,
-      "last_dt": "2026-12-17 12:00 UTC",
-      "last_ts_ms": 1797508800000,
-      "curr_signals": [
-        "EMA50 Bounce"
-      ]
+      "sl": 0.97258038,
+      "tp": 1.24083924,
+      "sl_pct": 8.42,
+      "tp_pct": 16.84,
+      "last_dt": "2026-12-17 16:00 UTC",
+      "last_ts_ms": 1797523200000,
+      "curr_signals": []
     }
   },
   {
@@ -144,32 +144,32 @@
     },
     "current_state": {
       "symbol": "LINKUSDT",
-      "price": 7.59,
-      "rsi": 65.6,
-      "atr": 0.18281892,
-      "vol_ratio": 0.65,
-      "vol_label": "average",
-      "ema20": 7.15340364,
-      "ema50": 7.2497488,
-      "ema200": 8.39120028,
+      "price": 7.6279,
+      "rsi": 66.6,
+      "atr": 0.18114155,
+      "vol_ratio": 0.43,
+      "vol_label": "low",
+      "ema20": 7.19366497,
+      "ema50": 7.26242309,
+      "ema200": 8.3830514,
       "ema_pos": [
         "above EMA20",
         "above EMA50",
         "below EMA200"
       ],
       "rsi_trend": [
-        46.2,
         57.0,
         60.7,
         62.1,
-        65.6
+        64.2,
+        66.6
       ],
-      "sl": 6.78945432,
-      "tp": 9.19109135,
-      "sl_pct": 10.55,
-      "tp_pct": 21.09,
-      "last_dt": "2026-12-17 12:00 UTC",
-      "last_ts_ms": 1797508800000,
+      "sl": 6.87175753,
+      "tp": 9.14018493,
+      "sl_pct": 9.91,
+      "tp_pct": 19.83,
+      "last_dt": "2026-12-17 16:00 UTC",
+      "last_ts_ms": 1797523200000,
       "curr_signals": []
     }
   },
@@ -187,33 +187,35 @@
     },
     "current_state": {
       "symbol": "DOGEUSDT",
-      "price": 0.04676,
-      "rsi": 56.5,
-      "atr": 0.00106699,
-      "vol_ratio": 0.99,
-      "vol_label": "average",
-      "ema20": 0.04544029,
-      "ema50": 0.04678451,
-      "ema200": 0.05431111,
+      "price": 0.04756,
+      "rsi": 60.6,
+      "atr": 0.00110644,
+      "vol_ratio": 0.47,
+      "vol_label": "low",
+      "ema20": 0.04563183,
+      "ema50": 0.0468104,
+      "ema200": 0.05424137,
       "ema_pos": [
         "above EMA20",
-        "below EMA50",
+        "above EMA50",
         "below EMA200"
       ],
       "rsi_trend": [
-        39.4,
         45.8,
         49.9,
         52.6,
-        56.5
+        55.9,
+        60.6
       ],
-      "sl": 0.0430999,
-      "tp": 0.0540802,
-      "sl_pct": 7.83,
-      "tp_pct": 15.65,
-      "last_dt": "2026-12-17 12:00 UTC",
-      "last_ts_ms": 1797508800000,
-      "curr_signals": []
+      "sl": 0.04357807,
+      "tp": 0.05552387,
+      "sl_pct": 8.37,
+      "tp_pct": 16.74,
+      "last_dt": "2026-12-17 16:00 UTC",
+      "last_ts_ms": 1797523200000,
+      "curr_signals": [
+        "EMA50 Bounce"
+      ]
     }
   },
   {
@@ -230,35 +232,33 @@
     },
     "current_state": {
       "symbol": "HBARUSDT",
-      "price": 0.04701,
-      "rsi": 58.6,
-      "atr": 0.00096162,
-      "vol_ratio": 0.51,
+      "price": 0.04783,
+      "rsi": 63.6,
+      "atr": 0.00098696,
+      "vol_ratio": 0.99,
       "vol_label": "average",
-      "ema20": 0.04577496,
-      "ema50": 0.0466556,
-      "ema200": 0.05279419,
+      "ema20": 0.04595172,
+      "ema50": 0.04669337,
+      "ema200": 0.05274515,
       "ema_pos": [
         "above EMA20",
         "above EMA50",
         "below EMA200"
       ],
       "rsi_trend": [
-        35.0,
         37.9,
         44.6,
         54.3,
-        58.6
+        57.1,
+        63.6
       ],
-      "sl": 0.04363151,
-      "tp": 0.05376697,
-      "sl_pct": 7.19,
-      "tp_pct": 14.37,
-      "last_dt": "2026-12-17 12:00 UTC",
-      "last_ts_ms": 1797508800000,
-      "curr_signals": [
-        "EMA50 Bounce"
-      ]
+      "sl": 0.04362391,
+      "tp": 0.05624218,
+      "sl_pct": 8.79,
+      "tp_pct": 17.59,
+      "last_dt": "2026-12-17 16:00 UTC",
+      "last_ts_ms": 1797523200000,
+      "curr_signals": []
     }
   },
   {
@@ -275,32 +275,32 @@
     },
     "current_state": {
       "symbol": "TAOUSDT",
-      "price": 161.93,
-      "rsi": 68.4,
-      "atr": 4.80222294,
-      "vol_ratio": 0.63,
+      "price": 163.93,
+      "rsi": 69.3,
+      "atr": 4.83645191,
+      "vol_ratio": 0.54,
       "vol_label": "average",
-      "ema20": 152.10699562,
-      "ema50": 151.52086004,
-      "ema200": 173.76308812,
+      "ema20": 153.05290533,
+      "ema50": 151.92874635,
+      "ema200": 173.64478862,
       "ema_pos": [
         "above EMA20",
         "above EMA50",
         "below EMA200"
       ],
       "rsi_trend": [
-        54.7,
         60.0,
         63.4,
         67.5,
-        68.4
+        64.9,
+        69.3
       ],
-      "sl": 146.51933312,
-      "tp": 192.75133376,
-      "sl_pct": 9.52,
-      "tp_pct": 19.03,
-      "last_dt": "2026-12-17 12:00 UTC",
-      "last_ts_ms": 1797508800000,
+      "sl": 148.74906443,
+      "tp": 194.29187115,
+      "sl_pct": 9.26,
+      "tp_pct": 18.52,
+      "last_dt": "2026-12-17 16:00 UTC",
+      "last_ts_ms": 1797523200000,
       "curr_signals": []
     }
   }
