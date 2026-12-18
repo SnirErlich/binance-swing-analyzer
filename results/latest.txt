@@ -35,73 +35,73 @@ Fetching TAOUSDT ...
 ==============================================================
 
   FETUSDT
-    Price       : 0.089200   RSI: 57.7   Vol: 0.34x avg -- low
+    Price       : 0.089800   RSI: 58.9   Vol: 0.03x avg -- low
     EMAs        : above EMA20 | above EMA50 | below EMA200
-    RSI 5-bar   : 59.6 -> 62.5 -> 58.8 -> 57.4 -> 57.7
-    SL (current): 0.087027  (-2.44%)
-    TP (current): 0.093547  (+4.87%)
+    RSI 5-bar   : 62.5 -> 58.8 -> 57.4 -> 57.4 -> 58.9
+    SL (current): 0.087057  (-3.05%)
+    TP (current): 0.095286  (+6.11%)
     Signal now  : none
-    Last candle : 2026-12-18 12:00 UTC
+    Last candle : 2026-12-18 16:00 UTC
 
   ONDOUSDT
-    Price       : 0.206920   RSI: 49.4   Vol: 0.26x avg -- low
-    EMAs        : above EMA20 | below EMA50 | below EMA200
-    RSI 5-bar   : 47.7 -> 50.1 -> 49.1 -> 45.0 -> 49.4
-    SL (current): 0.201055  (-2.83%)
-    TP (current): 0.218650  (+5.67%)
-    Signal now  : none
-    Last candle : 2026-12-18 12:00 UTC
+    Price       : 0.214670   RSI: 58.6   Vol: 1.19x avg -- average
+    EMAs        : above EMA20 | above EMA50 | below EMA200
+    RSI 5-bar   : 50.1 -> 49.1 -> 45.0 -> 51.8 -> 58.6
+    SL (current): 0.201010  (-6.36%)
+    TP (current): 0.241990  (+12.73%)
+    Signal now  : EMA50 Bounce
+    Last candle : 2026-12-18 16:00 UTC
 
   RENDERUSDT
-    Price       : 1.0450   RSI: 56.4   Vol: 0.21x avg -- low
+    Price       : 1.0550   RSI: 58.6   Vol: 0.76x avg -- average
     EMAs        : above EMA20 | above EMA50 | below EMA200
-    RSI 5-bar   : 54.7 -> 56.9 -> 56.4 -> 52.2 -> 56.4
-    SL (current): 1.0122  (-3.13%)
-    TP (current): 1.1105  (+6.27%)
-    Signal now  : EMA50 Bounce
-    Last candle : 2026-12-18 12:00 UTC
+    RSI 5-bar   : 56.9 -> 56.4 -> 52.2 -> 57.1 -> 58.6
+    SL (current): 1.0123  (-4.04%)
+    TP (current): 1.1403  (+8.09%)
+    Signal now  : none
+    Last candle : 2026-12-18 16:00 UTC
 
   LINKUSDT
-    Price       : 7.6568   RSI: 63.5   Vol: 0.69x avg -- average
+    Price       : 7.7326   RSI: 64.4   Vol: 0.55x avg -- average
     EMAs        : above EMA20 | above EMA50 | below EMA200
-    RSI 5-bar   : 58.9 -> 61.2 -> 63.2 -> 61.1 -> 63.5
-    SL (current): 7.3496  (-4.01%)
-    TP (current): 8.2712  (+8.02%)
+    RSI 5-bar   : 61.2 -> 63.2 -> 61.1 -> 66.4 -> 64.4
+    SL (current): 7.3936  (-4.38%)
+    TP (current): 8.4107  (+8.77%)
     Signal now  : none
-    Last candle : 2026-12-18 12:00 UTC
+    Last candle : 2026-12-18 16:00 UTC
 
   DOGEUSDT
-    Price       : 0.046330   RSI: 53.1   Vol: 0.60x avg -- average
-    EMAs        : above EMA20 | below EMA50 | below EMA200
-    RSI 5-bar   : 48.9 -> 50.0 -> 50.7 -> 50.1 -> 53.1
-    SL (current): 0.044974  (-2.93%)
-    TP (current): 0.049042  (+5.85%)
+    Price       : 0.047160   RSI: 57.7   Vol: 0.52x avg -- average
+    EMAs        : above EMA20 | above EMA50 | below EMA200
+    RSI 5-bar   : 50.0 -> 50.7 -> 50.1 -> 56.3 -> 57.7
+    SL (current): 0.044979  (-4.63%)
+    TP (current): 0.051523  (+9.25%)
     Signal now  : none
-    Last candle : 2026-12-18 12:00 UTC
+    Last candle : 2026-12-18 16:00 UTC
 
   HBARUSDT
-    Price       : 0.046870   RSI: 54.9   Vol: 0.92x avg -- average
+    Price       : 0.047180   RSI: 57.3   Vol: 0.13x avg -- low
     EMAs        : above EMA20 | above EMA50 | below EMA200
-    RSI 5-bar   : 57.8 -> 59.3 -> 55.2 -> 52.0 -> 54.9
-    SL (current): 0.045740  (-2.41%)
-    TP (current): 0.049130  (+4.82%)
-    Signal now  : EMA50 Bounce
-    Last candle : 2026-12-18 12:00 UTC
+    RSI 5-bar   : 59.3 -> 55.2 -> 52.0 -> 54.8 -> 57.3
+    SL (current): 0.045747  (-3.04%)
+    TP (current): 0.050046  (+6.08%)
+    Signal now  : none
+    Last candle : 2026-12-18 16:00 UTC
 
   TAOUSDT
-    Price       : 159.830   RSI: 59.3   Vol: 0.74x avg -- average
+    Price       : 163.450   RSI: 63.5   Vol: 0.49x avg -- low
     EMAs        : above EMA20 | above EMA50 | below EMA200
-    RSI 5-bar   : 59.9 -> 60.3 -> 59.5 -> 55.7 -> 59.3
-    SL (current): 153.678  (-3.85%)
-    TP (current): 172.135  (+7.70%)
+    RSI 5-bar   : 60.3 -> 59.5 -> 55.7 -> 61.6 -> 63.5
+    SL (current): 153.712  (-5.96%)
+    TP (current): 182.926  (+11.92%)
     Signal now  : none
-    Last candle : 2026-12-18 12:00 UTC
+    Last candle : 2026-12-18 16:00 UTC
 
 ==============================================================
   SECTION 4 -- VOLUME / CANDLE VALIDITY CHECK
 ==============================================================
-  WARNING  ONDOUSDT last candle volume is very low (0.26x avg) -- candle may still be forming. Wait for close before entering.
-  WARNING  RENDERUSDT last candle volume is very low (0.21x avg) -- candle may still be forming. Wait for close before entering.
+  WARNING  FETUSDT last candle volume is very low (0.03x avg) -- candle may still be forming. Wait for close before entering.
+  WARNING  HBARUSDT last candle volume is very low (0.13x avg) -- candle may still be forming. Wait for close before entering.
 
 ==============================================================
   SECTION 5 -- WINNER SELECTION
@@ -117,9 +117,9 @@ Fetching TAOUSDT ...
 ════════════════════════════════════════════
   TOP PICK: FETUSDT
 ════════════════════════════════════════════
-  ENTRY       : $0.089200
-  STOP LOSS   : $0.087027  (-2.44%)
-  TAKE PROFIT : $0.093547  (+4.87%)
+  ENTRY       : $0.089800
+  STOP LOSS   : $0.087057  (-3.05%)
+  TAKE PROFIT : $0.095286  (+6.11%)
   R:R         : 1:2.0
   Signal      : EMA50 Bounce (last historical)
   Backtest    : 0.0% win rate | 5 trades | EV -1.000R
@@ -132,11 +132,11 @@ Fetching TAOUSDT ...
 ════════════════════════════════════════════
   BACKUP: ONDOUSDT
 ════════════════════════════════════════════
-  ENTRY       : $0.206920
-  STOP LOSS   : $0.201055  (-2.83%)
-  TAKE PROFIT : $0.218650  (+5.67%)
+  ENTRY       : $0.214670
+  STOP LOSS   : $0.201010  (-6.36%)
+  TAKE PROFIT : $0.241990  (+12.73%)
   R:R         : 1:2.0
-  Signal      : EMA50 Bounce (last historical)
+  Signal      : EMA50 Bounce
   Backtest    : 0.0% win rate | 5 trades | EV -1.000R
 ════════════════════════════════════════════
 
